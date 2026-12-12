@@ -1,6 +1,6 @@
 # Yucheng He — academic website
 
-The homepage features a portrait, the interactive essay *The Social Life of Time*, and two highlighted studies. Research, Teaching, Talks & Conferences, CV, and Contact have separate pages.
+The homepage features a portrait, the interactive visualization *The Social Life of Time*, and two highlighted studies. Research, Teaching, Talks & Conferences, CV, and Contact have separate pages.
 
 ## The Social Life of Time
 

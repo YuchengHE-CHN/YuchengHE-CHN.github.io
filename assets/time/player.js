@@ -123,7 +123,7 @@ const ready=(async()=>{
  $('nextRequest').onclick=()=>requestMove(1);
  function describe(){
   document.documentElement.lang=choose('en','zh-Hans');$('lang').textContent=choose('中文','EN');
-  aria('overview',choose('Back to the essay cover','返回作品封面'));
+  aria('overview',choose('Back to the cover','返回作品封面'));
   aria('info',choose('How to read the diaries','如何阅读时间日记'));aria('close',choose('Close','关闭'));aria('replay',playlist?choose('Replay all','重播全部'):choose('Replay','重播'));
   const sections=choose(['Dinner','At work','After work','Family'],['晚餐','上班时','下班后','家庭共在']);
   for(let i of chapters){$('s'+i+'label').textContent=sections[i-1];active($('s'+i),i===chap)}

@@ -1,17 +1,14 @@
 {% assign essay_url = '/the-social-life-of-time/' | relative_url -%}
 <section id="visual-essay" aria-labelledby="essay-title">
   <div class="essay-eyebrow">
-    <span>Interactive visual essay</span> <span>Simulated time diaries</span>
+    <span>Time diaries</span> <span>Work &amp; family life</span>
   </div>
   <div class="essay-intro">
     <div>
       <h2 id="essay-title">The Social Life <em>of Time</em></h2>
       <p>Who gets time to read after dinner? Whose work follows them home?</p>
     </div>
-    <div class="essay-action">
-      <a href="{{ essay_url }}">Explore the essay <span aria-hidden="true">↗</span></a>
-      <small><time datetime="PT4M12S">4:12</time> &nbsp;·&nbsp; EN &nbsp;/&nbsp; <span lang="zh">中文</span></small>
-    </div>
+    <a class="essay-action" href="{{ essay_url }}">Explore the visualization <span aria-hidden="true">↗</span></a>
   </div>
   <nav class="essay-chapters" aria-label="The Social Life of Time chapters">
     {%- for chapter in site.data.time_essay %}
