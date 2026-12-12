@@ -20,3 +20,118 @@
 #academic-site .research-stories .rs-methods button:disabled{cursor:default;text-decoration:none;opacity:1}
 #academic-site .research-stories .rs-methods button:disabled{border-bottom-color:transparent}
 #academic-site .research-stories .rs-paper-head .rs-authors{font-size:14px}
+
+/* The Social Life of Time */
+#visual-essay {
+  --essay-bg: #080e14;
+  --essay-gold: #ecc689;
+  padding: 37px 0 39px;
+  border-top: 1px solid var(--rs-line);
+}
+#visual-essay .essay-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--rs-wine);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+#visual-essay .essay-eyebrow::after {
+  content: "";
+  width: 29px;
+  border-top: 1px solid;
+  opacity: .8;
+}
+#visual-essay .essay-eyebrow span:last-child { order: 1 }
+#visual-essay .essay-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin: 12px 0 23px;
+}
+#visual-essay .essay-intro h2 { font-size: clamp(33px,3.3vw,41px); letter-spacing: -.038em }
+#visual-essay .essay-intro p { margin: 9px 0 0; color: var(--rs-muted); font-size: 15px; line-height: 1.5 }
+#visual-essay .essay-action {
+  align-self: end;
+  display: grid;
+  justify-items: end;
+  gap: 6px;
+  flex-shrink: 0;
+}
+#visual-essay .essay-action a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  line-height: 1.3;
+  text-decoration: none;
+}
+#visual-essay .essay-action a span { font-size: 17px }
+#visual-essay .essay-action small { font-size: 12px; white-space: nowrap; color: var(--rs-muted) }
+#visual-essay .essay-chapters {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  padding: 22px 19px;
+  background: var(--essay-bg);
+  color: #faf0dc;
+}
+#visual-essay .essay-chapters a { color: inherit; text-decoration: none }
+#visual-essay .essay-chapters img { display: block; width: 100%; height: auto }
+#visual-essay .essay-label {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: baseline;
+  gap: 10px;
+  margin-top: 13px;
+  padding-top: 18px;
+  font: 19px/1.1 var(--rs-serif);
+  letter-spacing: -.015em;
+}
+#visual-essay .essay-label span { font: 500 11px/1 'Helvetica Neue',Arial,sans-serif; color: var(--essay-gold); letter-spacing: .07em }
+#visual-essay .essay-label::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  border-top: 1px solid #525860;
+}
+#visual-essay a:first-child .essay-label::after { left: 50% }
+#visual-essay a:last-child .essay-label::after { right: 50% }
+#visual-essay .essay-label::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: .5px;
+  transform: translate(-50%,-50%);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--essay-gold);
+  box-shadow: 0 0 0 4px var(--essay-bg);
+  z-index: 1;
+}
+#visual-essay .essay-action a:is(:hover,:focus-visible),
+#visual-essay .essay-chapters a:is(:hover,:focus-visible) .essay-label { text-decoration: underline; text-underline-offset: 4px }
+#visual-essay .essay-chapters a:is(:hover,:focus-visible) { color: var(--essay-gold) }
+#visual-essay .essay-chapters a:focus-visible { outline: 2px solid var(--essay-gold); outline-offset: 3px }
+@media (max-width: 680px) {
+  #visual-essay { padding: 28px 0 30px }
+  #visual-essay .essay-eyebrow { font-size: 10px; letter-spacing: .083em; gap: 8px }
+  #visual-essay .essay-eyebrow::after { width: 19px }
+  #visual-essay .essay-intro { display: block; margin: 13px 0 17px }
+  #visual-essay .essay-intro h2 { font-size: clamp(28px,8.2vw,35px) }
+  #visual-essay .essay-intro p { font-size: 14px; line-height: 1.6; margin-top: 10px }
+  #visual-essay .essay-action { display: flex; justify-content: space-between; align-items: center; margin-top: 16px }
+  #visual-essay .essay-action a { font-size: 14px; gap: 6px; min-height: 44px; margin-block: -11px }
+  #visual-essay .essay-action small { font-size: 11.5px }
+  #visual-essay .essay-chapters { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 23px 0; padding: 19px 6px 22px }
+  #visual-essay .essay-label { font-size: 16px; margin-top: 9px; padding-top: 13px; gap: 7px }
+  #visual-essay .essay-label::before { width: 4px; height: 4px }
+  #visual-essay .essay-label span { font-size: 10px }
+  #visual-essay a:nth-child(odd) .essay-label::after { left: 50% }
+  #visual-essay a:nth-child(even) .essay-label::after { right: 50% }
+}

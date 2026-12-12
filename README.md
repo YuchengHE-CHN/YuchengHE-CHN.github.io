@@ -1,6 +1,14 @@
 # Yucheng He — academic website
 
-The active site uses a burgundy design with a homepage portrait, two featured research areas, and separate Research, Teaching, Talks & Conferences, CV, and Contact pages.
+The homepage features a portrait, the interactive essay *The Social Life of Time*, and two highlighted studies. Research, Teaching, Talks & Conferences, CV, and Contact have separate pages.
+
+## The Social Life of Time
+
+The homepage include `_includes/academic/time-essay.html` uses four WebP stills. Chapter names, questions, and displayed durations come from `_data/time_essay.yml`. Keep the chapter order and durations aligned with the soundtrack and the offsets in `assets/time/player.js`.
+
+The standalone page at `/the-social-life-of-time/` plays all four simulated diary films in sequence. Add `#s1`, `#s2`, `#s3`, or `#s4` for a single chapter. The page tries to start with sound. Visitors see the cover with sound and muted choices if autoplay is blocked, reduced motion or data saving is enabled, or the page opens in the background.
+
+Edit the cover in `_pages/the-social-life-of-time.html` and the player in `_includes/academic/time-player.html`. The corresponding styles and scripts live under `assets/time/`. The renderer loads local WebP sheets by chapter, including smaller dinner sheets on mobile, and a single synchronized `chapters/score.m4a`. Preview through the local server below to check media loading, chapter links, and playback.
 
 ## Maintaining this site
 

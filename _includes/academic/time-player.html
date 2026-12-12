@@ -1,0 +1,48 @@
+<main id="main" hidden aria-busy="true">
+<header>
+<h1><button id="overview"><span aria-hidden="true">← </span>The Social Life of Time</button></h1>
+<div class="chapters" role="group" aria-label="Chapters">
+<button id="s1"><b>01</b><span id="s1label">Dinner</span></button>
+<button id="s2"><b>02</b><span id="s2label">Work</span></button>
+<button id="s3"><b>03</b><span id="s3label">After work</span></button>
+<button id="s4"><b>04</b><span id="s4label">Family</span></button>
+</div>
+<div class="tools">
+<button id="playall" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h12M3 11h8M3 17h6"/><path d="m14 11 7 5-7 5z" fill="currentColor" stroke="none"/></svg><span id="alltext">Play all</span><span id="total">4:12</span></button>
+<button id="lang">中文</button>
+<button id="audio" aria-label="Mute soundtrack" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9H6L12 4V20L6 15H2Z"/><path id="waves" d="M16 9l6 6m0-6l-6 6"/></svg></button>
+<button id="info" aria-controls="help" aria-label="About" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M11 11h1v5h1M12 7v.1"/></svg></button>
+</div>
+</header>
+<div id="stage">
+<canvas id="space" width="1280" height="720" tabindex="0" role="img" aria-label="Animated time diaries"></canvas>
+<div id="load-error" role="alert" hidden><span></span><button id="retry">Try again</button></div>
+<span id="tip" hidden></span><div id="load" role="status">Loading the diaries…</div>
+<aside id="help" hidden><button id="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5L19 19M5 19L19 5"/></svg></button><h2 id="guide"></h2><div id="detail"></div></aside>
+</div>
+<p id="audio-status" role="status" hidden></p>
+<div id="controls"><div id="activity" hidden></div>
+<div id="requests" hidden>
+<button id="prevRequest"><svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg><span id="prevLabel">Previous request</span></button>
+<span id="requestLine"></span>
+<button id="nextRequest"><span id="nextLabel">Next request</span><svg viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></svg></button>
+</div>
+<div class="row">
+<nav aria-label="Views"><button id="film">Film</button><button id="cube">Time cube</button><button id="timeline">Timelines</button><button id="pairs" hidden>Shared settings</button><button id="duo" hidden>Two homes</button><button id="rooms" hidden>At home</button><button id="compare">Compare</button><button id="results" hidden>Results</button></nav>
+<div class="group" id="cast" hidden><div class="group" id="people">
+<button style="--spot:#ffa183">Lin</button><button style="--spot:#91c6f1">Kai</button>
+<button style="--spot:#f3d16d">Jo</button><button style="--spot:#78dabc"></button>
+</div>
+<div class="group" id="homes" hidden><span id="homeLabel">Home</span><button id="homeA">A</button><button id="homeB">B</button></div>
+<button id="trails" aria-pressed="true">Trails on</button></div>
+<span id="hint"></span>
+</div>
+<div class="group" id="transport">
+<button id="play" aria-label="Play"><svg viewBox="0 0 20 20" aria-hidden="true"><path id="symbol" d="M5 2L18 10L5 18Z"/></svg></button>
+<button id="replay" aria-label="Replay"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v6h6M4 10A8.3 8.3 0 1 1 5 17"/></svg></button>
+<output id="stamp" for="time">00:00</output>
+<div id="scrub"><div id="rail"><div id="fill"></div></div><input id="time" type="range" min="0" max="60" step=".05" value="0" aria-label="Time"><div id="marks"></div></div>
+</div>
+<footer><a class="site-link" href="{{ '/' | relative_url }}#visual-essay">← Yucheng He</a><span id="caption"></span><span id="keyboard"></span></footer>
+</div>
+</main>

@@ -1,0 +1,78 @@
+---
+layout: null
+permalink: /the-social-life-of-time/
+title: "The Social Life of Time"
+excerpt: "Four stories of work and family life told through simulated time diaries. Watch the films or explore the time cubes, timelines and networks."
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  {% include seo.html %}
+  <meta property="og:image" content="{{ '/assets/time/cube-3.webp' | absolute_url }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/images/favicon.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/time/player.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/time/cover.css' | relative_url }}">
+  <script defer src="{{ '/assets/time/chapters/engine.js' | relative_url }}"></script>
+  <script defer src="{{ '/assets/time/player.js' | relative_url }}"></script>
+</head>
+<body>
+  <section id="cover" role="main" aria-labelledby="essay-title">
+    <div class="top">
+      <a class="back" href="{{ '/' | relative_url }}#visual-essay">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3M11 4L3 12l8 8"/></svg>Yucheng He
+      </a>
+      <div class="languages" role="group" aria-label="Language / 语言">
+        <button id="english" lang="en" aria-pressed="true" aria-label="English">EN</button>
+        <span aria-hidden="true">/</span>
+        <button id="chinese" lang="zh-Hans" aria-pressed="false">中文</button>
+      </div>
+    </div>
+    <div class="hero">
+      <div class="copy">
+        <div class="eyebrow">
+          <span id="essay-label"><span class="en">An interactive visual essay</span><span class="zh">互动视觉随笔</span></span>
+          <span id="chapter-label" hidden></span>
+        </div>
+        <h1 id="essay-title" lang="en">The Social Life <br><em>of Time</em></h1>
+        <p id="summary">
+          <span class="en">Follow four stories of work and family life through simulated time diaries.</span>
+          <span class="zh">跟随四组模拟时间日记，看看工作与家庭如何塑造我们的一天。</span>
+        </p>
+        <div class="actions">
+          <button id="start">
+            <svg viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" stroke="none" d="M3 1L16 9 3 17Z"/></svg>
+            <span class="en">Play with sound</span><span class="zh">有声播放</span>
+            <small id="duration">4:12</small>
+          </button>
+          <button id="muted"><span class="en">Play muted</span><span class="zh">静音播放</span></button>
+        </div>
+        <noscript>Enable JavaScript to play the films and explore the diaries.</noscript>
+      </div>
+      <img id="art" src="{{ '/assets/time/cube-3.webp' | relative_url }}" width="956" height="652" alt="">
+    </div>
+    <div class="index">
+      <h2><span class="en">Choose a chapter</span><span class="zh">选择章节</span></h2>
+      <span class="en">Each chapter includes a film and interactive views.</span>
+      <span class="zh">每章都包含影片和可交互的图表。</span>
+    </div>
+    <div class="choices">
+      {% for chapter in site.data.time_essay %}
+      <button data-chapter="{{ forloop.index }}" data-image="{{ '/assets/time/cube-' | append: forloop.index | append: '.webp' | relative_url }}">
+        <span class="label">
+          <span class="number">0{{ forloop.index }}</span>
+          <span class="en">{{ chapter.name }}</span><span class="zh">{{ chapter.name_zh }}</span>
+          <small>{{ chapter.duration }}</small>
+        </span>
+        <span class="question"><span class="en">{{ chapter.question }}</span><span class="zh">{{ chapter.question_zh }}</span></span>
+      </button>
+      {% endfor %}
+    </div>
+    <button id="whole" hidden><span class="en">Watch all four chapters · 4:12</span><span class="zh">观看全部四章 · 4:12</span></button>
+  </section>
+  {% include academic/time-player.html %}
+  <audio id="score" preload="none" src="{{ '/assets/time/chapters/score.m4a' | relative_url }}"></audio>
+</body>
+</html>

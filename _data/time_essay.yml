@@ -1,0 +1,20 @@
+- name: Dinner
+  name_zh: 晚餐
+  question: Who gets time to read?
+  question_zh: 谁有时间读书？
+  duration: "1:12"
+- name: At work
+  name_zh: 上班时
+  question: Who can interrupt whom?
+  question_zh: 谁可以打断谁的工作？
+  duration: "1:00"
+- name: After work
+  name_zh: 下班后
+  question: When does work end?
+  question_zh: 一天的工作何时结束？
+  duration: "1:00"
+- name: Family
+  name_zh: 家庭共在
+  question: Together, but with whom?
+  question_zh: 一家人都在家，谁和谁在一起？
+  duration: "1:00"
